@@ -1,0 +1,216 @@
+/* nav
+{
+    font-family:"Raleway", sans-serif;
+}
+@media (min-width:400px)
+{
+    ul
+    {
+       flex-direction: row;
+       justify-content: space-between;
+    }
+} */
+
+.outer-box{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    grid-template-rows: 200px 200px;
+    grid-auto-rows: 200px 200px ;
+    gap: 10px;
+    margin-top: 130px;
+    margin-bottom: 10px;
+}
+.title{
+      font-family: "Playfair", serif;
+}
+.image{
+    background-color: blue;
+    color: white;
+    font-size: 4rem;
+    text-align: center;
+    transition: all 50ms ease-in-out;
+
+    &:hover{
+        transform: scale(1.05);
+    }
+}
+.image1{
+    grid-template-rows:100px 200px ;
+    background-image: url("./images/india.jpg");
+    background-size: cover;
+    background-position: center;
+    grid-row: span 2;
+    transition: all 1s ease-in-out;
+
+    &:hover{
+        transform: (1.0);
+    }
+}
+.image2{
+    background-image: url("./images/dudhsagar.jpg");
+    background-size: cover;
+    transition: all 1s ease-in-out;
+    grid-row: span 1;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image3{
+    background-image: url("./images/india1.jpg");
+    background-size: cover;
+    background-position: center;   
+    grid-column: span 1;
+    transition: all 1s ease-in-out;
+    grid-row: span 2;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image4{
+    background-image: url("./images/india2.jpg");
+    background-size: cover;
+    background-position: center;
+    transition: all 1s ease-in-out;
+
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image5{
+    background-image: url("./images/india3.jpg");
+    background-size: cover;
+    background-position: center;
+    transition: all 1s ease-in-out;
+    grid-row: span 2;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image6{
+    background-image: url("./images/india4.jpg");
+    background-size: cover;
+    background-position: center;
+    transition: all 1s ease-in-out;
+    grid-row: span 2;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image7{
+    background-image: url("./images/india5.avif");
+    background-size: cover;
+    background-position: center;
+    grid-row: span 2;
+    grid-column:span 1 ;
+    transition: all 1s ease-in-out;
+
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image8{
+    background-image: url("./images/rameshwaram.jpg");
+    background-size: cover;
+    background-position: center;
+    grid-row: span 2;
+    transition: all 1s ease-in-out;
+
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image9{
+    background-image: url("./images/india6.jpg");
+    background-size: cover;
+    background-position: center;
+    transition: all 1s ease-in-out;
+    grid-row: span 2;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image10{
+    background-image: url("./images/india7.avif");
+    background-size: cover;
+    background-position: center;
+    grid-row: span 2;
+    transition: all 1s ease-in-out;
+
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image11{
+    background-image: url("./images/Beautiful-Scenic-places-in-India.jpeg");
+    background-size: cover;
+    /* background-position: center; */
+    transition: all 1s ease-in-out;
+    grid-row: span 2;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image12{
+    background-image: url("./images/dharmapuri-1654194392_6e3e3cdfdd3337059dd5.webp");
+    background-size: cover;
+    transition: all 1s ease-in-out;
+    grid-row: span 2;
+
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image13{
+    background-image: url("./images/india8.jpg");
+    background-size: cover;
+    grid-column: span 1;
+    transition: all 1s ease-in-out;
+    
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image14{
+    background-image: url("./images/large_1.jpg");
+    background-size: cover;
+    grid-column: span 1;
+    transition: all 1s ease-in-out;
+    grid-row: span 1;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+.image15{
+    background-image: url("./images/Munnar.jpg");
+    background-size: cover;
+    transition: all 1s ease-in-out;
+    grid-column: span 1;
+    grid-row: span 1;
+    &:hover{
+        transform: (1.0);
+    }    
+}
+
+
+
+@media(max-width:600px){
+    .outer-box{
+    grid-template-columns: repeat(1,1fr); 
+    grid-template-rows: 300px 300px;
+    grid-auto-rows: 300px 300px ;
+    gap: 20px;           
+    }
+    .image{
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
+
+
+
+
+
+
+
+
+
